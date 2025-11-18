@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "132514972609",
+    "firebase_url": "https://calling-application-8c744-default-rtdb.firebaseio.com",
+    "project_id": "calling-application-8c744",
+    "storage_bucket": "calling-application-8c744.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:132514972609:android:b5f34ba8f380cc2ca8a540",
+        "android_client_info": {
+          "package_name": "com.example.calling_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDSBnTCLCdkv5aAmCQrHgoFngWARhkeJQg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
